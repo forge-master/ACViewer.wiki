@@ -1,7 +1,6 @@
 ACViewer is a tool to explore/export/edit assets from the Scimitar/Anvil/AnvilNext based games (mostly Assassin's Creed games).
 
-Current version can be downloaded from here
-[ACViewer_0.2.16.zip](https://drive.google.com/file/d/1BeSJpAEdckXrQEOLXSM0NFWkfFfiizNg/view?usp=sharing)
+Current version can be downloaded from [here](https://github.com/forge-master/ACViewer/releases/)
 
 Discord community: https://discord.gg/TxzJ2juVgM
 
