@@ -23,6 +23,7 @@ AC games:
 * Assassin's Creed Odyssey
 * Assassin's Creed Discovery Tour Greece
 * Assassin's Creed Valhalla
+* Assassin's Creed Mirage
 
 Non AC games:
 * Prince of Persia 2008
